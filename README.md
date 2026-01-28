@@ -1,2 +1,2 @@
 # PrivacyPolicy
-Privacy Policy for SeizureCare
+Seizure Care does not collect, store, or share any personal data.
